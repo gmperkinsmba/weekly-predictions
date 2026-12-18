@@ -19,3 +19,7 @@ Older decision rows remain readable with their original IDs, immutable predictio
 ## Local store
 
 SQLite stores records and append-only events outside the app folder at the existing `~/.local/share/decision-notebook/` path. IDs are strings. JSON export is user initiated. No account, LLM, or external service is used.
+
+## Local signing
+
+The optional per-app certificate fingerprint selects the same Keychain identity on each Mac build. The bundle identifier stays fixed. Signing failures stop the build.

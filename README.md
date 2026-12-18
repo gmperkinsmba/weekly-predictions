@@ -48,3 +48,7 @@ Evidence and results are entered by the user. Scores are descriptive and become 
 ## License
 
 MIT. See `LICENSE`.
+
+## Keep macOS permissions across local builds
+
+To reuse a signing identity, save its 40-character certificate SHA-1 fingerprint in `~/.config/macos-app-signing/io.github.gmperkinsmba.decisionnotebook`. Use a code-signing identity in your Mac keychain. Keep the private key in Keychain. Run the usual build command. The first change of identity can require new privacy approvals. If the configured signature fails verification, the build stops.
